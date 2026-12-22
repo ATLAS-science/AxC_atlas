@@ -1,0 +1,104 @@
+edition,year,kind,title,people,session,track,programme
+2,2016,session,Opening and Keynote,Hans-Joachim Wunderlich,,,axc2016.txt
+2,2016,keynote,Approximate Computing: Ready for Prime Time?,Anand Raghunathan,Opening and Keynote,,axc2016.txt
+2,2016,session,Posters,,,,axc2016.txt
+2,2016,poster,Approximate Computing: Facing The Control Flow,M. Ammar Ben Khadra; Dominik Stoffel; Wolfgang Kunz,Posters,,axc2016.txt
+2,2016,poster,Towards Approximate Computing Applications by Employing Mutation Code Approach,Mario Barbareschi; Domenico Amelino; Antonino Mazzeo; Alberto Bosio,Posters,,axc2016.txt
+2,2016,poster,The Gamma multiset rewriting paradigm: a parallel approximate computing framework,Gabriel Paillard; Rubens Almeida; Rui Mello Junior; Felipe M. G. França,Posters,,axc2016.txt
+2,2016,poster,Data Driven Optimizations for MTJ based Stochastic Computing,Ankit Mondal; Ankur Srivastava,Posters,,axc2016.txt
+2,2016,poster,Weather and Climate Simulations with Approximate Computing,Stephen Jeffress; Tim N. Palmer; Peter D. Düben,Posters,,axc2016.txt
+2,2016,session,Session 1: Multi-Level Design and Test,Jörg Henkel,,,axc2016.txt
+2,2016,paper,Data Dependent Loop Approximation Technique in High-Level Synthesis,Seogoo Lee; Lizy K. John; Andreas Gerstlauer,Session 1: Multi-Level Design and Test,,axc2016.txt
+2,2016,paper,Multi-Level Approximation for Inexact Accelerator Synthesis Under Voltage Island Constraints,Georgios Zervakis; Sotirios Xydis; Vasileios Tsoutsouras; Dimitrios Soudris; Kiamal Z. Pekmestzi,Session 1: Multi-Level Design and Test,,axc2016.txt
+2,2016,paper,Hardware/Software Co-Characterization for Approximate Computing,Alexander Schöll; Claus Braun; Hans-Joachim Wunderlich,Session 1: Multi-Level Design and Test,,axc2016.txt
+2,2016,paper,A Case Study on the Approximate Test of Integrated Circuits,Imran Wali; Arnaud Virazel; Patrick Girard; Mario Barbareschi; Alberto Bosio,Session 1: Multi-Level Design and Test,,axc2016.txt
+2,2016,session,Session 2: Near Memory Computing and Deep Learning,Marco Platzner,,,axc2016.txt
+2,2016,paper,NAX: Near Data Approximate Computing,Amir Yazdanbakhsh; Choungki Song; Pejman Lotfi-Kamran; Hadi Esmaeilzadeh; Nam Sung Kim; Jacob Sacks,Session 2: Near Memory Computing and Deep Learning,,axc2016.txt
+2,2016,paper,Approximate Computing in Deep Neural Networks,Hokchhay Tann; Soheil Hashemi; R. Iris Bahar; Sherief Reda,Session 2: Near Memory Computing and Deep Learning,,axc2016.txt
+2,2016,paper,Using deep learning and imprecise computation for safety critical applications,Chi-Sheng Shih; Chang-Min Yang; Chun-Yo Lin; Pei-Kuei Tsung; Roy Ju,Session 2: Near Memory Computing and Deep Learning,,axc2016.txt
+2,2016,session,Session 3: Applications,,,,axc2016.txt
+2,2016,paper,Trading sharpness with energy consumption in a lens autofocus application,Anca Molnos; Yves Durand; Nicolas Gonthier; Christian Fabre,Session 3: Applications,,axc2016.txt
+2,2016,paper,Numeric Function Approximation with Separate Accuracy Domains,Jochen Rust; Steffen Paul,Session 3: Applications,,axc2016.txt
+2,2016,paper,Using Approximate Computing in Scientific Codes,Michael Lass; Thomas D. Kühne; Christian Plessl,Session 3: Applications,,axc2016.txt
+3,2018,session,Keynote 1,,,,axc2018.txt
+3,2018,keynote,Design and Test for Approximate Computing - On the Curse and Beauty of Randomness,Andreas Burg,Keynote 1,,axc2018.txt
+3,2018,session,Session I: Test,,,,axc2018.txt
+3,2018,paper,On the Testing of Approximate Integrated Circuits for Embedded applications considering Average-Error Metrics,Marcello Traiola; Arnaud Virazel; Patrick Girard,Session I: Test,,axc2018.txt
+3,2018,paper,ATE-Accuracy Trade-Offs for Approximate Adders and Multipliers in Pipelined Processor Datapaths,Moritz Weißbrich; Ardalan Najafi; Alberto García-Ortiz; Guillermo Payá-Vayá,Session I: Test,,axc2018.txt
+3,2018,session,Keynote 2,,,,axc2018.txt
+3,2018,keynote,Playing with number representations and operator-level approximations,Olivier Sentieys,Keynote 2,,axc2018.txt
+3,2018,session,Session II: Design,,,,axc2018.txt
+3,2018,paper,On the Maximum Function in Stochastic Neural Networks,Florian Neugebauer; Ilia Polian; John P. Hayes,Session II: Design,,axc2018.txt
+3,2018,paper,CIRCA: Towards a Modular and Extensible Framework for Approximate Circuit Generation,Linus Witschen; Tobias Wiersema; Hassan Ghasemzadeh Mohammadi; Muhammad Awais; Marco Platzner,Session II: Design,,axc2018.txt
+3,2018,paper,Evaluation of Approximate Computing Techniques for Power Reduction on FPGAs,Jorge Echavarria; Katja Schütz; Andreas Becher; Stefan Wildermann; Jürgen Teich,Session II: Design,,axc2018.txt
+3,2018,paper,Using MTBDDs for Error-Metric Evaluation in Computer Algebra Based Approximate Hardware Generation,Saman Fröhlich; Daniel Große; Rolf Drechsler,Session II: Design,,axc2018.txt
+3,2018,session,Special Session,,,,axc2018.txt
+3,2018,invited,Approximate Computing for Machine Learning: A Cross-Layer Approach,Muhammad Shafique; Muhammad Abdullah Hanif,Special Session,,axc2018.txt
+3,2018,invited,Error Propagation Estimation on Approximate Designs with Compiler-Driven Support,Jörg Henkel; Jorge Castro-Godínez,Special Session,,axc2018.txt
+3,2018,invited,Automated synthesis of approximate circuits,Zdenek Vasícek,Special Session,,axc2018.txt
+3,2018,session,Session III: Reliability,,,,axc2018.txt
+3,2018,paper,A low-cost approach for determining the impact of Functional Approximation,Marcello Traiola; Alessandro Savino; Stefano Di Carlo,Session III: Reliability,,axc2018.txt
+3,2018,paper,No-Reference Error-Tolerability Evaluation for Videos via Edge and Extreme-Value Checking,Tong-Yu Hsieh; Shang-En Chan; Chao-Ru Chen; Pao-Chien Li; Chi-Hsuan Ho,Session III: Reliability,,axc2018.txt
+3,2018,paper,Increasing Circuit Lifetime by Accepting Precise Adders to work as Approximate Ones,Wilson-Javier Pérez-Holguín; Ernesto Sánchez,Session III: Reliability,,axc2018.txt
+3,2018,paper,On Using Approximate Computing to Build an Error Detection Scheme,Bastien Deveautour; Arnaud Virazel; Patrick Girard,Session III: Reliability,,axc2018.txt
+3,2018,paper,Performances VS Reliability: Approximate Computing can make the difference,Gennaro Severino Rodrigues; Fernanda Lima Kastensmidt; Vincent Pouget,Session III: Reliability,,axc2018.txt
+4,2019,session,Keynote 1,,,,axc2019.txt
+4,2019,keynote,Transprecision Computing for Energy-Efficiency,Cristiano Malossi,Keynote 1,,axc2019.txt
+4,2019,session,Invited Talk,,,,axc2019.txt
+4,2019,invited,Approximate Computing in HPC: building from ground up,Alessandro Cilardo,Invited Talk,,axc2019.txt
+4,2019,session,Keynote 2,,,,axc2019.txt
+4,2019,keynote,"Re-Engineering Computing with Neuro-Inspired Learning: Devices, Circuits, Systems, and Approximations",Kaushik Roy,Keynote 2,,axc2019.txt
+4,2019,session,Technical Session 1,,,,axc2019.txt
+4,2019,paper,Resilience-based Mapping of Deep Neural Network Operations to Approximate Computing Units,Christoph Schorn; Matthias Roth; Andre Guntoro; Gerd Ascheid,Technical Session 1,,axc2019.txt
+4,2019,paper,Noise Budgeting in Multiple-Kernel Word-Length Optimization,Van-Phu Ha; Tomofumi Yuki; Olivier Sentieys,Technical Session 1,,axc2019.txt
+4,2019,paper,Reliability Evaluation of Mixed-Precision Architectures,Paolo Rech; Fernando Fernandes dos Santos; Daniel Oliveira,Technical Session 1,,axc2019.txt
+4,2019,paper,Approximate Computing of Transcendental Functions Applied to Artificial Neural Networks,Xin Fan; Arthur Ruder; Cecilia Höffler; Tobias Gemmeke,Technical Session 1,,axc2019.txt
+4,2019,session,Technical Session 2,,,,axc2019.txt
+4,2019,paper,Targeting Approximation through Data Lifetime: A Quest for Optimization Metrics,Alessandro Savino; Michele Portolan; Stefano Di Carlo; Régis Leveugle,Technical Session 2,,axc2019.txt
+4,2019,paper,Jump Search: A Fast Technique for the Synthesis of Approximate Circuits,Linus Witschen; Hassan Ghasemzadeh Mohammadi; Matthias Artmann; Marco Platzner,Technical Session 2,,axc2019.txt
+4,2019,paper,An Approximate Communication Technique for Energy Efficient Networks on Chip,Giuseppe Ascia; Vincenzo Catania; John Jose; Salvatore Monteleone; Maurizio Palesi; Davide Patti,Technical Session 2,,axc2019.txt
+4,2019,paper,Adjustable Precision Computing Using Redundant Arithmetic,Ali Skaf; Mona Ezzadeen; Mounir Benabdenbi; Laurent Fesquet,Technical Session 2,,axc2019.txt
+4,2019,paper,Towards One Million Component Library of Approximate Circuits,Lukás Sekanina; Zdenek Vasícek; Vojtech Mrazek,Technical Session 2,,axc2019.txt
+4,2019,paper,Exploiting Approximate Computing to Increase System Lifetime,Ernesto Sánchez; Paolo Bernardi; Wilson-Javier Pérez-Holguín,Technical Session 2,,axc2019.txt
+4,2019,paper,Approximate Computing for Sizing Hidden Layer in CNN,Stefano Marrone; Carlo Sansone,Technical Session 2,,axc2019.txt
+6,2021,session,Invited Talks,,,,axc2021.txt
+6,2021,invited,Approximate Computing for Low Power Circuits and Systems,Weiqiang Liu,Invited Talks,,axc2021.txt
+6,2021,invited,Automated and Sound Approximation of Numerical Kernels,Eva Darulova,Invited Talks,,axc2021.txt
+6,2021,invited,Approximate Computing – The Holy Grail of Low-Energy Electronic Systems?,Jari Nurmi,Invited Talks,,axc2021.txt
+6,2021,session,Session 1: Approximate computing in Machine Learning and DSP Applications,,,,axc2021.txt
+6,2021,paper,Neural Network Hardware Acceleration Based on Hybrid Approximate Multipliers,Siyuan Liang; Ke Chen; Pengfei Huang; Peipei Yin; Weiqiang Liu,Session 1: Approximate computing in Machine Learning and DSP Applications,,axc2021.txt
+6,2021,paper,CNN Compression through Retraining-free Weight Sharing,Etienne Dupuis; David Novo; Ian O'Connor; Alberto Bosio,Session 1: Approximate computing in Machine Learning and DSP Applications,,axc2021.txt
+6,2021,paper,Combining Logic Refactoring and Approximate Computing to Power- and Area-Efficient Gaussian Filter Designs,Marcio Monteiro; Ismael Seidel; Mateus Grellert; José Luís Güntzel; Leonardo Bandeira Soares; Cristina Meinhardt,Session 1: Approximate computing in Machine Learning and DSP Applications,,axc2021.txt
+6,2021,session,Session 2: Approximate Design Techniques,,,,axc2021.txt
+6,2021,paper,Approximate PIM: An IMPLY-based Approximate Adder,Seyed Erfan Fatemieh; Mohammad Reza Reshadinezhad; Nima TaheriNejad,Session 2: Approximate Design Techniques,,axc2021.txt
+6,2021,paper,Assertion-aware based approximate computing,Moreno Bragaglio; Samuele Mori; Samuele Germiniani; Alberto Bosio; Marcello Traiola; Graziano Pravadelli,Session 2: Approximate Design Techniques,,axc2021.txt
+6,2021,paper,Task Scheduling on Mixed-Precision MPSoC,Ahmad Sadigh Baroughi; Stefan Huemer; Hadi Shahriar Shahhoseini; Nima TaheriNejad,Session 2: Approximate Design Techniques,,axc2021.txt
+6,2021,session,Session 3: Approximate Synthesis for FPGA targets,,,,axc2021.txt
+6,2021,paper,Approximation Space Exploration for FPGA Accelerators Using Fault Injection,Ioannis Tsounis; Athanasios Papadimitriou; Mihalis Psarakis,Session 3: Approximate Synthesis for FPGA targets,,axc2021.txt
+6,2021,paper,Exploring a Decision Tree Synthesis Flow for Approximate Circuits,Isac de Souza Campos; Augusto Berndt; Brunno A. Abreu; Jonata Tyska Carvalho; Mateus Grellert; Cristina Meinhardt,Session 3: Approximate Synthesis for FPGA targets,,axc2021.txt
+6,2021,paper,A Catalog-based AIG-Rewriting Approach to the Design of Approximate Components,Mario Barbareschi; Salvatore Barone; Nicola Mazzocca; Alberto Moriconi,Session 3: Approximate Synthesis for FPGA targets,,axc2021.txt
+7,2022,session,Keynotes,Benjamin Carrión Schäfer,,,axc2022.txt
+7,2022,keynote,Using Error Correction Coding in Blockchain Systems,Lara Dolecek,Keynotes,,axc2022.txt
+7,2022,keynote,Quantization for Low-precision Deep Learning,Steve Dai,Keynotes,,axc2022.txt
+7,2022,session,Session 1,Jorge Castro-Godínez,,,axc2022.txt
+7,2022,session,Session 2,Alexandra Kourfali,,,axc2022.txt
+8,2023,session,Keynote,,,,axc2023.txt
+8,2023,keynote,Approximate Computing for Machine Learning and Beyond,Nima TaheriNejad,Keynote,,axc2023.txt
+8,2023,session,Cross-Layer and AI-based Approximation,,,,axc2023.txt
+8,2023,paper,Cross-Layer Approximations for System-Level Optimizations: Challenges and Opportunities,Jorge Castro-Godínez; Muhammad Abdullah Hanif; Muhammad Shafique,Cross-Layer and AI-based Approximation,,axc2023.txt
+8,2023,paper,Design Space Exploration of Approximate Computing Techniques with a Reinforcement Learning Approach,Sepide Saeedi; Alessandro Savino; Stefano Di Carlo,Cross-Layer and AI-based Approximation,,axc2023.txt
+8,2023,session,Invited Talk 1,,,,axc2023.txt
+8,2023,invited,Approximate Computing Methods towards Resource-Efficient and Dependable Deep Learning for Industrial Applications,Cecilia De la Parra,Invited Talk 1,,axc2023.txt
+8,2023,session,Approximation in the Field,,,,axc2023.txt
+8,2023,paper,Exploit Approximation to Support Fault Resiliency in MPI-based Applications,Roberto Rocco; Gianluca Palermo,Approximation in the Field,,axc2023.txt
+8,2023,paper,Stochastic Computing as a Defence Against Adversarial Attacks,Florian Neugebauer; Vivek Vekariya; Ilia Polian; John P. Hayes,Approximation in the Field,,axc2023.txt
+8,2023,paper,Guardband Optimization for the Preconditioned Conjugate Gradient Method,Natalia Lylina; Stefan Holst; Hanieh Jafarzadeh; Alexandra Kourfali; Hans-Joachim Wunderlich,Approximation in the Field,,axc2023.txt
+8,2023,paper,Multi-Metric SMT-Based Evaluation of Worst-Case-Error for Approximate Circuits,Morteza Rezaalipour; Lorenzo Ferretti; Ilaria Scarabottolo; George A. Constantinides; Laura Pozzi,Approximation in the Field,,axc2023.txt
+8,2023,paper,Low Power Streaming of Sensor Data Using Gray Code-Based Approximate Communication,Somayeh Sadeghi Kohan; Sybille Hellebrand; Hans-Joachim Wunderlich,Approximation in the Field,,axc2023.txt
+8,2023,session,Invited Talk 2,,,,axc2023.txt
+8,2023,invited,Is it possible to reduce memory footprint without affecting reliability? An overview on DNNs exploiting approximate computing techniques,Annachiara Ruospo,Invited Talk 2,,axc2023.txt
+8,2023,session,Circuit Level Approximation,,,,axc2023.txt
+8,2023,paper,Generic Accuracy Configurable Matrix Multiplication-Addition Accelerator using HLS,Luis G. León-Vega; Jorge Castro-Godínez,Circuit Level Approximation,,axc2023.txt
+8,2023,paper,A Parametrizable Template for Approximate Logic Synthesis,Morteza Rezaalipour; Marco Biasion; Ilaria Scarabottolo; George A. Constantinides; Laura Pozzi,Circuit Level Approximation,,axc2023.txt
+8,2023,paper,Input-aware accuracy characterization for approximate circuits,Ali Piri; Salvatore Pappalardo; Salvatore Barone; Mario Barbareschi; Bastien Deveautour; Marcello Traiola; Ian O'Connor; Alberto Bosio,Circuit Level Approximation,,axc2023.txt
+8,2023,paper,AxASRE: A Novel Approach to Approximate Adder Synthesis Results Estimation,Pedro T. L. Pereira; Guilherme Paim; Paulo F. Flores; Eduardo A. C. da Costa; Sergio Bampi,Circuit Level Approximation,,axc2023.txt

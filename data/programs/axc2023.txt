@@ -1,0 +1,23 @@
+# AxC 2023 (8th AxC), held with DSN 2023
+# source: https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Keynote | 
+@keynote Approximate Computing for Machine Learning and Beyond | Nima TaheriNejad {Nima TaheriNejad Dblpedxhcjb}
+@session Cross-Layer and AI-based Approximation | 
+Cross-Layer Approximations for System-Level Optimizations: Challenges and Opportunities | Jorge Castro-Godínez {Jorge Castro-Godínez Dblpcbixbcae}; Muhammad Abdullah Hanif {Muhammad Abdullah Hanif Dblpbjbxcefb}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}
+Design Space Exploration of Approximate Computing Techniques with a Reinforcement Learning Approach | Sepide Saeedi {Sepide Saeedi Dblpdccxjgdh}; Alessandro Savino {Alessandro Savino Dblphdxhgie}; Stefano Di Carlo {Stefano Di Carlo Dblphixbbgj}
+@session Invited Talk 1 | 
+@invited Approximate Computing Methods towards Resource-Efficient and Dependable Deep Learning for Industrial Applications | Cecilia De la Parra {Cecilia De la Parra Dblpcgixcdfd}
+@session Approximation in the Field | 
+Exploit Approximation to Support Fault Resiliency in MPI-based Applications | Roberto Rocco {Roberto Rocco Dblpcjbxefge}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}
+Stochastic Computing as a Defence Against Adversarial Attacks | Florian Neugebauer {Florian Neugebauer Dblpbjjxihaf}; Vivek Vekariya {Vivek Vekariya Dblpdfexedee}; Ilia Polian {Ilia Polian Dblpjexeffc}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+Guardband Optimization for the Preconditioned Conjugate Gradient Method | Natalia Lylina {Natalia Lylina Dblpcebxajdc}; Stefan Holst {Stefan Holst Dblpfixdfae}; Hanieh Jafarzadeh {Hanieh Jafarzadeh Dblpdccxdefa}; Alexandra Kourfali {Alexandra Kourfali Dblpbfjxceij}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+Multi-Metric SMT-Based Evaluation of Worst-Case-Error for Approximate Circuits | Morteza Rezaalipour {Morteza Rezaalipour Dblpccdxjeba}; Lorenzo Ferretti {Lorenzo Ferretti Dblpbifxhcea}; Ilaria Scarabottolo {Ilaria Scarabottolo Dblpcbixbbgi}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Laura Pozzi {Laura Pozzi Dblppxlaurapozzi}
+Low Power Streaming of Sensor Data Using Gray Code-Based Approximate Communication | Somayeh Sadeghi Kohan {Somayeh Sadeghi Kohan Dblpeixbbaha}; Sybille Hellebrand {Sybille Hellebrand Dblpjdxfhjj}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@session Invited Talk 2 | 
+@invited Is it possible to reduce memory footprint without affecting reliability? An overview on DNNs exploiting approximate computing techniques | Annachiara Ruospo {Annachiara Ruospo Dblpcdgxdddh}
+@session Circuit Level Approximation | 
+Generic Accuracy Configurable Matrix Multiplication-Addition Accelerator using HLS | Luis G. León-Vega {Luis G. León-Vega Dblpcfixebje}; Jorge Castro-Godínez {Jorge Castro-Godínez Dblpcbixbcae}
+A Parametrizable Template for Approximate Logic Synthesis | Morteza Rezaalipour {Morteza Rezaalipour Dblpccdxjeba}; Marco Biasion {Marco Biasion Dblpdfexegce}; Ilaria Scarabottolo {Ilaria Scarabottolo Dblpcbixbbgi}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Laura Pozzi {Laura Pozzi Dblppxlaurapozzi}
+Input-aware accuracy characterization for approximate circuits | Ali Piri {Ali Piri Dblpdccxjjbh}; Salvatore Pappalardo {Salvatore Pappalardo Dblpbhexjjjj}; Salvatore Barone {Salvatore Barone Dblpcedxbbcj}; Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Bastien Deveautour {Bastien Deveautour Dblpbidxfaha}; Marcello Traiola {Marcello Traiola Dblpbjbxgigg}; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Alberto Bosio {Alberto Bosio Dblpgcxbead}
+AxASRE: A Novel Approach to Approximate Adder Synthesis Results Estimation | Pedro T. L. Pereira {Pedro T. L. Pereira Dblpcfhxfcjd}; Guilherme Paim {Guilherme Paim Dblpbhaxbece}; Paulo F. Flores {Paulo F. Flores Dblpeaxgbbg}; Eduardo A. C. da Costa {Eduardo A. C. da Costa Dblpdjxefb}; Sergio Bampi {Sergio Bampi Dblpiexfgjd}

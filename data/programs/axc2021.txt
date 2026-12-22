@@ -1,0 +1,19 @@
+# AxC 2021 (6th AxC), held with ICCAD 2021
+# source: https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Invited Talks | 
+@invited Approximate Computing for Low Power Circuits and Systems | Weiqiang Liu
+@invited Automated and Sound Approximation of Numerical Kernels | Eva Darulova {Eva Darulova Dblphfxbadcc}
+@invited Approximate Computing – The Holy Grail of Low-Energy Electronic Systems? | Jari Nurmi {Jari Nurmi Dblpdgxgfcj}
+@session Session 1: Approximate computing in Machine Learning and DSP Applications | 
+Neural Network Hardware Acceleration Based on Hybrid Approximate Multipliers | Siyuan Liang {Siyuan Liang Dblpcafxihghyc}; Ke Chen {Ke Chen Dblpehxgfcjybi}; Pengfei Huang {Pengfei Huang Dblpifxgeha}; Peipei Yin {Peipei Yin Dblphaxgfbg}; Weiqiang Liu {Weiqiang Liu Dblpadxcaijyb}
+CNN Compression through Retraining-free Weight Sharing | Etienne Dupuis {Etienne Dupuis Dblpcgfxifhf}; David Novo {David Novo Dblpihxedfa}; Ian O'Connor {Ian O'Connor Dblpaexbcji}; Alberto Bosio {Alberto Bosio Dblpgcxbead}
+Combining Logic Refactoring and Approximate Computing to Power- and Area-Efficient Gaussian Filter Designs | Marcio Monteiro {Marcio Monteiro Dblpjcxhiia}; Ismael Seidel {Ismael Seidel Dblpbdfxfbdh}; Mateus Grellert {Mateus Grellert Dblpcjxjifa}; José Luís Güntzel {José Luís Güntzel Dblpaexdcih}; Leonardo Bandeira Soares {Leonardo Bandeira Soares Dblpbgaxafgc}; Cristina Meinhardt {Cristina Meinhardt Dblpdixbbbg}
+@session Session 2: Approximate Design Techniques | 
+Approximate PIM: An IMPLY-based Approximate Adder | Seyed Erfan Fatemieh {Seyed Erfan Fatemieh Dblpcjexicjb}; Mohammad Reza Reshadinezhad {Mohammad Reza Reshadinezhad Dblpiixbbchg}; Nima TaheriNejad {Nima TaheriNejad Dblpedxhcjb}
+Assertion-aware based approximate computing | Moreno Bragaglio {Moreno Bragaglio Dblpcifxeach}; Samuele Mori {Samuele Mori Dblpdddxhhda}; Samuele Germiniani {Samuele Germiniani Dblpcifxeaci}; Alberto Bosio {Alberto Bosio Dblpgcxbead}; Marcello Traiola {Marcello Traiola Dblpbjbxgigg}; Graziano Pravadelli {Graziano Pravadelli Dblpiexcaeh}
+Task Scheduling on Mixed-Precision MPSoC | Ahmad Sadigh Baroughi {Ahmad Sadigh Baroughi Dblpdfaxcabc}; Stefan Huemer; Hadi Shahriar Shahhoseini {Hadi Shahriar Shahhoseini Dblpcaxggbe}; Nima TaheriNejad {Nima TaheriNejad Dblpedxhcjb}
+@session Session 3: Approximate Synthesis for FPGA targets | 
+Approximation Space Exploration for FPGA Accelerators Using Fault Injection | Ioannis Tsounis {Ioannis Tsounis Dblpcehxaceb}; Athanasios Papadimitriou {Athanasios Papadimitriou Dblpbeexegcf}; Mihalis Psarakis {Mihalis Psarakis Dblpiaxbdic}
+Exploring a Decision Tree Synthesis Flow for Approximate Circuits | Isac de Souza Campos {Isac de Souza Campos Dblpciaxddig}; Augusto Berndt; Brunno A. Abreu {Brunno A. Abreu Dblpcbaxbdfh}; Jonata Tyska Carvalho {Jonata Tyska Carvalho Dblpbjbxhchd}; Mateus Grellert {Mateus Grellert Dblpcjxjifa}; Cristina Meinhardt {Cristina Meinhardt Dblpdixbbbg}
+A Catalog-based AIG-Rewriting Approach to the Design of Approximate Components | Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Salvatore Barone {Salvatore Barone Dblpcedxbbcj}; Nicola Mazzocca {Nicola Mazzocca Dblpcexcjbg}; Alberto Moriconi {Alberto Moriconi Dblpdebxfjhc}

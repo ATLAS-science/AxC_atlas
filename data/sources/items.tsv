@@ -1,0 +1,105 @@
+# One row per programme item of AxC. Read by tools/import_items.py. edition: the year (2015b = the second edition of 2015).
+edition	kind	title	people	source
+2016	session	Opening and Keynote	Hans-Joachim Wunderlich#02/1297	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	keynote	Approximate Computing: Ready for Prime Time?	Anand Raghunathan#74/3747	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	session	Posters		https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	poster	Approximate Computing: Facing The Control Flow	M. Ammar Ben Khadra#142/7847;Dominik Stoffel#95/2383;Wolfgang Kunz#69/4734	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	poster	Towards Approximate Computing Applications by Employing Mutation Code Approach	Mario Barbareschi#134/1019;Domenico Amelino#187/9950;Antonino Mazzeo#46/20;Alberto Bosio#62/1403	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	poster	The Gamma multiset rewriting paradigm: a parallel approximate computing framework	Gabriel Paillard#35/1540;Rubens Almeida#;Rui Mello Junior#;Felipe M. G. França#f/FelipeMaiaGalvaoFranca	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	poster	Data Driven Optimizations for MTJ based Stochastic Computing	Ankit Mondal#200/2063;Ankur Srivastava#83/1695	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	poster	Weather and Climate Simulations with Approximate Computing	Stephen Jeffress#175/2495;Tim N. Palmer#01/9474;Peter D. Düben#39/10840	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	session	Session 1: Multi-Level Design and Test	Jörg Henkel#h/JorgHenkel	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Data Dependent Loop Approximation Technique in High-Level Synthesis	Seogoo Lee#137/9256;Lizy K. John#j/LizyKurianJohn;Andreas Gerstlauer#96/2951	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Multi-Level Approximation for Inexact Accelerator Synthesis Under Voltage Island Constraints	Georgios Zervakis#135/0008;Sotirios Xydis#19/1327;Vasileios Tsoutsouras#19/9807;Dimitrios Soudris#s/DimitriosSoudris;Kiamal Z. Pekmestzi#03/1577	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Hardware/Software Co-Characterization for Approximate Computing	Alexander Schöll#123/7970;Claus Braun#75/8337;Hans-Joachim Wunderlich#02/1297	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	A Case Study on the Approximate Test of Integrated Circuits	Imran Wali#155/6112;Arnaud Virazel#46/6853;Patrick Girard#48/6113-1;Mario Barbareschi#134/1019;Alberto Bosio#62/1403	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	session	Session 2: Near Memory Computing and Deep Learning	Marco Platzner#68/3728	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	NAX: Near Data Approximate Computing	Amir Yazdanbakhsh#44/8745;Choungki Song#68/11180;Pejman Lotfi-Kamran#49/4847;Hadi Esmaeilzadeh#00/809;Nam Sung Kim#18/1402;Jacob Sacks#208/8837	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Approximate Computing in Deep Neural Networks	Hokchhay Tann#183/6202;Soheil Hashemi#170/0113;R. Iris Bahar#68/3828;Sherief Reda#11/6528	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Using deep learning and imprecise computation for safety critical applications	Chi-Sheng Shih#63/1414;Chang-Min Yang#168/3871;Chun-Yo Lin#;Pei-Kuei Tsung#33/1444;Roy Ju#j/RoyDzChingJu	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	session	Session 3: Applications		https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Trading sharpness with energy consumption in a lens autofocus application	Anca Molnos#59/3148;Yves Durand#27/5990;Nicolas Gonthier#228/6976;Christian Fabre#89/4740	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Numeric Function Approximation with Separate Accuracy Domains	Jochen Rust#116/1760;Steffen Paul#57/349	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2016	paper	Using Approximate Computing in Scientific Codes	Michael Lass#192/3469;Thomas D. Kühne#169/3113;Christian Plessl#76/5938	https://approximate.uni-paderborn.de/pages/general-info/program.php
+2018	session	Keynote 1		https://www.lirmm.fr/axc18
+2018	keynote	Design and Test for Approximate Computing - On the Curse and Beauty of Randomness	Andreas Burg#69/9547	https://www.lirmm.fr/axc18
+2018	session	Session I: Test		https://www.lirmm.fr/axc18
+2018	paper	On the Testing of Approximate Integrated Circuits for Embedded applications considering Average-Error Metrics	Marcello Traiola#191/6866;Arnaud Virazel#46/6853;Patrick Girard#48/6113-1	https://www.lirmm.fr/axc18
+2018	paper	ATE-Accuracy Trade-Offs for Approximate Adders and Multipliers in Pipelined Processor Datapaths	Moritz Weißbrich#209/3073;Ardalan Najafi#149/0423;Alberto García-Ortiz#80/3384;Guillermo Payá-Vayá#64/1540	https://www.lirmm.fr/axc18
+2018	session	Keynote 2		https://www.lirmm.fr/axc18
+2018	keynote	Playing with number representations and operator-level approximations	Olivier Sentieys#28/4014	https://www.lirmm.fr/axc18
+2018	session	Session II: Design		https://www.lirmm.fr/axc18
+2018	paper	On the Maximum Function in Stochastic Neural Networks	Florian Neugebauer#199/8705;Ilia Polian#94/4552;John P. Hayes#92/2628	https://www.lirmm.fr/axc18
+2018	paper	CIRCA: Towards a Modular and Extensible Framework for Approximate Circuit Generation	Linus Witschen#175/4634;Tobias Wiersema#60/10319;Hassan Ghasemzadeh Mohammadi#62/6023-2;Muhammad Awais#80/3639-9;Marco Platzner#68/3728	https://www.lirmm.fr/axc18
+2018	paper	Evaluation of Approximate Computing Techniques for Power Reduction on FPGAs	Jorge Echavarria#159/2488;Katja Schütz#234/1435;Andreas Becher#153/0650;Stefan Wildermann#24/5422;Jürgen Teich#t/JurgenTeich	https://www.lirmm.fr/axc18
+2018	paper	Using MTBDDs for Error-Metric Evaluation in Computer Algebra Based Approximate Hardware Generation	Saman Fröhlich#202/7680;Daniel Große#68/758;Rolf Drechsler#d/RolfDrechsler	https://www.lirmm.fr/axc18
+2018	session	Special Session		https://www.lirmm.fr/axc18
+2018	invited	Approximate Computing for Machine Learning: A Cross-Layer Approach	Muhammad Shafique#s/MuhammadShafique;Muhammad Abdullah Hanif#191/2451	https://www.lirmm.fr/axc18
+2018	invited	Error Propagation Estimation on Approximate Designs with Compiler-Driven Support	Jörg Henkel#h/JorgHenkel;Jorge Castro-Godínez#218/1204	https://www.lirmm.fr/axc18
+2018	invited	Automated synthesis of approximate circuits	Zdenek Vasícek#07/1601	https://www.lirmm.fr/axc18
+2018	session	Session III: Reliability		https://www.lirmm.fr/axc18
+2018	paper	A low-cost approach for determining the impact of Functional Approximation	Marcello Traiola#191/6866;Alessandro Savino#73/7684;Stefano Di Carlo#78/1169	https://www.lirmm.fr/axc18
+2018	paper	No-Reference Error-Tolerability Evaluation for Videos via Edge and Extreme-Value Checking	Tong-Yu Hsieh#51/3754;Shang-En Chan#222/5423;Chao-Ru Chen#213/5061;Pao-Chien Li#;Chi-Hsuan Ho#138/2432	https://www.lirmm.fr/axc18
+2018	paper	Increasing Circuit Lifetime by Accepting Precise Adders to work as Approximate Ones	Wilson-Javier Pérez-Holguín#78/275;Ernesto Sánchez#s/ErnestoSanchez	https://www.lirmm.fr/axc18
+2018	paper	On Using Approximate Computing to Build an Error Detection Scheme	Bastien Deveautour#183/5070;Arnaud Virazel#46/6853;Patrick Girard#48/6113-1	https://www.lirmm.fr/axc18
+2018	paper	Performances VS Reliability: Approximate Computing can make the difference	Gennaro Severino Rodrigues#180/6930;Fernanda Lima Kastensmidt#l/FGdLimaKastensmidt;Vincent Pouget#67/1524	https://www.lirmm.fr/axc18
+2019	session	Keynote 1		https://date19.date-conference.com/conference/workshop-w05
+2019	keynote	Transprecision Computing for Energy-Efficiency	Cristiano Malossi#49/9752	https://date19.date-conference.com/conference/workshop-w05
+2019	session	Invited Talk		https://date19.date-conference.com/conference/workshop-w05
+2019	invited	Approximate Computing in HPC: building from ground up	Alessandro Cilardo#18/2951	https://date19.date-conference.com/conference/workshop-w05
+2019	session	Keynote 2		https://date19.date-conference.com/conference/workshop-w05
+2019	keynote	Re-Engineering Computing with Neuro-Inspired Learning: Devices, Circuits, Systems, and Approximations	Kaushik Roy#r/KaushikRoy	https://date19.date-conference.com/conference/workshop-w05
+2019	session	Technical Session 1		https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Resilience-based Mapping of Deep Neural Network Operations to Approximate Computing Units	Christoph Schorn#190/7209;Matthias Roth#72/8923;Andre Guntoro#95/6393;Gerd Ascheid#02/5336	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Noise Budgeting in Multiple-Kernel Word-Length Optimization	Van-Phu Ha#268/1582;Tomofumi Yuki#14/8025;Olivier Sentieys#28/4014	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Reliability Evaluation of Mixed-Precision Architectures	Paolo Rech#64/5340;Fernando Fernandes dos Santos#05/5022-1;Daniel Oliveira#121/1932	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Approximate Computing of Transcendental Functions Applied to Artificial Neural Networks	Xin Fan#87/3021-2;Arthur Ruder#;Cecilia Höffler#;Tobias Gemmeke#52/1021	https://date19.date-conference.com/conference/workshop-w05
+2019	session	Technical Session 2		https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Targeting Approximation through Data Lifetime: A Quest for Optimization Metrics	Alessandro Savino#73/7684;Michele Portolan#00/594;Stefano Di Carlo#78/1169;Régis Leveugle#05/2696	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Jump Search: A Fast Technique for the Synthesis of Approximate Circuits	Linus Witschen#175/4634;Hassan Ghasemzadeh Mohammadi#62/6023-2;Matthias Artmann#240/9270;Marco Platzner#68/3728	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	An Approximate Communication Technique for Energy Efficient Networks on Chip	Giuseppe Ascia#23/357;Vincenzo Catania#12/529;John Jose#123/7042;Salvatore Monteleone#119/9556;Maurizio Palesi#45/1025;Davide Patti#97/589	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Adjustable Precision Computing Using Redundant Arithmetic	Ali Skaf#90/4022;Mona Ezzadeen#243/1132;Mounir Benabdenbi#38/6397;Laurent Fesquet#67/3243	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Towards One Million Component Library of Approximate Circuits	Lukás Sekanina#49/5896;Zdenek Vasícek#07/1601;Vojtech Mrazek#157/1370	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Exploiting Approximate Computing to Increase System Lifetime	Ernesto Sánchez#s/ErnestoSanchez;Paolo Bernardi#61/78-2;Wilson-Javier Pérez-Holguín#78/275	https://date19.date-conference.com/conference/workshop-w05
+2019	paper	Approximate Computing for Sizing Hidden Layer in CNN	Stefano Marrone#08/6606-2;Carlo Sansone#90/5377	https://date19.date-conference.com/conference/workshop-w05
+2021	session	Invited Talks		https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	invited	Approximate Computing for Low Power Circuits and Systems	Weiqiang Liu#	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	invited	Automated and Sound Approximation of Numerical Kernels	Eva Darulova#75/10322	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	invited	Approximate Computing – The Holy Grail of Low-Energy Electronic Systems?	Jari Nurmi#36/6529	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	session	Session 1: Approximate computing in Machine Learning and DSP Applications		https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Neural Network Hardware Acceleration Based on Hybrid Approximate Multipliers	Siyuan Liang#205/8767-2;Ke Chen#47/6529-18;Pengfei Huang#85/6470;Peipei Yin#70/6516;Weiqiang Liu#03/2089-1	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	CNN Compression through Retraining-free Weight Sharing	Etienne Dupuis#265/8575;David Novo#87/4350;Ian O'Connor#04/1298;Alberto Bosio#62/1403	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Combining Logic Refactoring and Approximate Computing to Power- and Area-Efficient Gaussian Filter Designs	Marcio Monteiro#92/7880;Ismael Seidel#135/5137;Mateus Grellert#29/9850;José Luís Güntzel#04/3287;Leonardo Bandeira Soares#160/0562;Cristina Meinhardt#38/1116	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	session	Session 2: Approximate Design Techniques		https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Approximate PIM: An IMPLY-based Approximate Adder	Seyed Erfan Fatemieh#294/8291;Mohammad Reza Reshadinezhad#88/11276;Nima TaheriNejad#43/7291	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Assertion-aware based approximate computing	Moreno Bragaglio#285/4027;Samuele Mori#333/7730;Samuele Germiniani#285/4028;Alberto Bosio#62/1403;Marcello Traiola#191/6866;Graziano Pravadelli#84/2047	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Task Scheduling on Mixed-Precision MPSoC	Ahmad Sadigh Baroughi#350/2012;Stefan Huemer#;Hadi Shahriar Shahhoseini#20/6614;Nima TaheriNejad#43/7291	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	session	Session 3: Approximate Synthesis for FPGA targets		https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Approximation Space Exploration for FPGA Accelerators Using Fault Injection	Ioannis Tsounis#247/0241;Athanasios Papadimitriou#144/4625;Mihalis Psarakis#80/1382	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	Exploring a Decision Tree Synthesis Flow for Approximate Circuits	Isac de Souza Campos#280/3386;Augusto Berndt#;Brunno A. Abreu#210/1357;Jonata Tyska Carvalho#191/7273;Mateus Grellert#29/9850;Cristina Meinhardt#38/1116	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2021	paper	A Catalog-based AIG-Rewriting Approach to the Design of Approximate Components	Mario Barbareschi#134/1019;Salvatore Barone#243/1129;Nicola Mazzocca#24/2916;Alberto Moriconi#341/5972	https://lists.mcs.anl.gov/pipermail/hpc-announce/2021-October/008230.html
+2022	session	Keynotes	Benjamin Carrión Schäfer#92/3091	https://www.iti.uni-stuttgart.de/dokumente/programAxC.pdf
+2022	keynote	Using Error Correction Coding in Blockchain Systems	Lara Dolecek#35/3690	https://www.iti.uni-stuttgart.de/dokumente/programAxC.pdf
+2022	keynote	Quantization for Low-precision Deep Learning	Steve Dai#80/10397	https://www.iti.uni-stuttgart.de/dokumente/programAxC.pdf
+2022	session	Session 1	Jorge Castro-Godínez#218/1204	https://www.iti.uni-stuttgart.de/dokumente/programAxC.pdf
+2022	session	Session 2	Alexandra Kourfali#159/2489	https://www.iti.uni-stuttgart.de/dokumente/programAxC.pdf
+2023	session	Keynote		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	keynote	Approximate Computing for Machine Learning and Beyond	Nima TaheriNejad#43/7291	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	session	Cross-Layer and AI-based Approximation		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Cross-Layer Approximations for System-Level Optimizations: Challenges and Opportunities	Jorge Castro-Godínez#218/1204;Muhammad Abdullah Hanif#191/2451;Muhammad Shafique#s/MuhammadShafique	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Design Space Exploration of Approximate Computing Techniques with a Reinforcement Learning Approach	Sepide Saeedi#322/9637;Alessandro Savino#73/7684;Stefano Di Carlo#78/1169	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	session	Invited Talk 1		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	invited	Approximate Computing Methods towards Resource-Efficient and Dependable Deep Learning for Industrial Applications	Cecilia De la Parra#268/2353	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	session	Approximation in the Field		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Exploit Approximation to Support Fault Resiliency in MPI-based Applications	Roberto Rocco#291/4564;Gianluca Palermo#87/565	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Stochastic Computing as a Defence Against Adversarial Attacks	Florian Neugebauer#199/8705;Vivek Vekariya#354/4344;Ilia Polian#94/4552;John P. Hayes#92/2628	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Guardband Optimization for the Preconditioned Conjugate Gradient Method	Natalia Lylina#241/0932;Stefan Holst#58/3504;Hanieh Jafarzadeh#322/3450;Alexandra Kourfali#159/2489;Hans-Joachim Wunderlich#02/1297	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Multi-Metric SMT-Based Evaluation of Worst-Case-Error for Approximate Circuits	Morteza Rezaalipour#223/9410;Lorenzo Ferretti#185/7240;Ilaria Scarabottolo#218/1168;George A. Constantinides#38/1966;Laura Pozzi#p/LauraPozzi	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Low Power Streaming of Sensor Data Using Gray Code-Based Approximate Communication	Somayeh Sadeghi Kohan#48/11070;Sybille Hellebrand#93/5799;Hans-Joachim Wunderlich#02/1297	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	session	Invited Talk 2		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	invited	Is it possible to reduce memory footprint without affecting reliability? An overview on DNNs exploiting approximate computing techniques	Annachiara Ruospo#236/3337	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	session	Circuit Level Approximation		https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Generic Accuracy Configurable Matrix Multiplication-Addition Accelerator using HLS	Luis G. León-Vega#258/4194;Jorge Castro-Godínez#218/1204	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	A Parametrizable Template for Approximate Logic Synthesis	Morteza Rezaalipour#223/9410;Marco Biasion#354/4624;Ilaria Scarabottolo#218/1168;George A. Constantinides#38/1966;Laura Pozzi#p/LauraPozzi	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	Input-aware accuracy characterization for approximate circuits	Ali Piri#322/9917;Salvatore Pappalardo#174/9999;Salvatore Barone#243/1129;Mario Barbareschi#134/1019;Bastien Deveautour#183/5070;Marcello Traiola#191/6866;Ian O'Connor#04/1298;Alberto Bosio#62/1403	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
+2023	paper	AxASRE: A Novel Approach to Approximate Adder Synthesis Results Estimation	Pedro T. L. Pereira#257/5293;Guilherme Paim#170/1424;Paulo F. Flores#40/6116;Eduardo A. C. da Costa#39/451;Sergio Bampi#84/5693	https://www.iti.uni-stuttgart.de/dokumente/Program_AxC23_v5.pdf
