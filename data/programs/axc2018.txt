@@ -1,0 +1,25 @@
+# AxC 2018 (3rd AxC), held with ETS 2018
+# source: https://www.lirmm.fr/axc18 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Keynote 1 | 
+@keynote Design and Test for Approximate Computing - On the Curse and Beauty of Randomness | Andreas Burg {Andreas Burg Dblpgjxjfeh}
+@session Session I: Test | 
+On the Testing of Approximate Integrated Circuits for Embedded applications considering Average-Error Metrics | Marcello Traiola {Marcello Traiola Dblpbjbxgigg}; Arnaud Virazel {Arnaud Virazel Dblpegxgifd}; Patrick Girard {Patrick Girard Dblpeixgbbdyb}
+ATE-Accuracy Trade-Offs for Approximate Adders and Multipliers in Pipelined Processor Datapaths | Moritz Weißbrich {Moritz Weißbrich Dblpcajxdahd}; Ardalan Najafi {Ardalan Najafi Dblpbejxaecd}; Alberto García-Ortiz {Alberto García-Ortiz Dblpiaxddie}; Guillermo Payá-Vayá {Guillermo Payá-Vayá Dblpgexbfea}
+@session Keynote 2 | 
+@keynote Playing with number representations and operator-level approximations | Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+@session Session II: Design | 
+On the Maximum Function in Stochastic Neural Networks | Florian Neugebauer {Florian Neugebauer Dblpbjjxihaf}; Ilia Polian {Ilia Polian Dblpjexeffc}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+CIRCA: Towards a Modular and Extensible Framework for Approximate Circuit Generation | Linus Witschen {Linus Witschen Dblpbhfxegde}; Tobias Wiersema {Tobias Wiersema Dblpgaxbadbj}; Hassan Ghasemzadeh Mohammadi {Hassan Ghasemzadeh Mohammadi Dblpgcxgacdyc}; Muhammad Awais {Muhammad Awais Dblpiaxdgdjyj}; Marco Platzner {Marco Platzner Dblpgixdhci}
+Evaluation of Approximate Computing Techniques for Power Reduction on FPGAs | Jorge Echavarria {Jorge Echavarria Dblpbfjxceii}; Katja Schütz {Katja Schütz Dblpcdexbedf}; Andreas Becher {Andreas Becher Dblpbfdxagfa}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Using MTBDDs for Error-Metric Evaluation in Computer Algebra Based Approximate Hardware Generation | Saman Fröhlich {Saman Fröhlich Dblpcacxhgia}; Daniel Große {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+@session Special Session | 
+@invited Approximate Computing for Machine Learning: A Cross-Layer Approach | Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Muhammad Abdullah Hanif {Muhammad Abdullah Hanif Dblpbjbxcefb}
+@invited Error Propagation Estimation on Approximate Designs with Compiler-Driven Support | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}; Jorge Castro-Godínez {Jorge Castro-Godínez Dblpcbixbcae}
+@invited Automated synthesis of approximate circuits | Zdenek Vasícek {Zdenek Vasícek Dblpahxbgab}
+@session Session III: Reliability | 
+A low-cost approach for determining the impact of Functional Approximation | Marcello Traiola {Marcello Traiola Dblpbjbxgigg}; Alessandro Savino {Alessandro Savino Dblphdxhgie}; Stefano Di Carlo {Stefano Di Carlo Dblphixbbgj}
+No-Reference Error-Tolerability Evaluation for Videos via Edge and Extreme-Value Checking | Tong-Yu Hsieh {Tong-Yu Hsieh Dblpfbxdhfe}; Shang-En Chan {Shang-En Chan Dblpcccxfecd}; Chao-Ru Chen {Chao-Ru Chen Dblpcbdxfagb}; Pao-Chien Li; Chi-Hsuan Ho {Chi-Hsuan Ho Dblpbdixcedc}
+Increasing Circuit Lifetime by Accepting Precise Adders to work as Approximate Ones | Wilson-Javier Pérez-Holguín {Wilson-Javier Pérez-Holguín Dblphixchf}; Ernesto Sánchez {Ernesto Sánchez Dblpsxernestosanchez}
+On Using Approximate Computing to Build an Error Detection Scheme | Bastien Deveautour {Bastien Deveautour Dblpbidxfaha}; Arnaud Virazel {Arnaud Virazel Dblpegxgifd}; Patrick Girard {Patrick Girard Dblpeixgbbdyb}
+Performances VS Reliability: Approximate Computing can make the difference | Gennaro Severino Rodrigues {Gennaro Severino Rodrigues Dblpbiaxgjda}; Fernanda Lima Kastensmidt {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}; Vincent Pouget {Vincent Pouget Dblpghxbfce}

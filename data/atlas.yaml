@@ -1,0 +1,21 @@
+# Settings of the AxC atlas. Read by tools/build_atlas.py.
+id: axc
+short: "AxC"
+name: "Workshop on Approximate Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/AxC_atlas
+site: https://atlas-science.github.io/AxC_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the Workshop on Approximate Computing (AxC):
+  a workshop on computers that save time and energy by giving an answer that is only almost exact, when nobody needs more, for example in a picture. It began on its own in Paderborn in 2015 and then met with a different conference almost every year: ESWEEK, ETS, DATE (Florence, 2019), ICCAD, DAC and DSN.
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2015, 2020 and 2024, and the authors of the papers of 2022.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.

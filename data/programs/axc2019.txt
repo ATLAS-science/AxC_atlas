@@ -1,0 +1,22 @@
+# AxC 2019 (4th AxC), held with DATE 2019
+# source: https://date19.date-conference.com/conference/workshop-w05 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Keynote 1 | 
+@keynote Transprecision Computing for Energy-Efficiency | Cristiano Malossi {Cristiano Malossi Dblpejxjhfc}
+@session Invited Talk | 
+@invited Approximate Computing in HPC: building from ground up | Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}
+@session Keynote 2 | 
+@keynote Re-Engineering Computing with Neuro-Inspired Learning: Devices, Circuits, Systems, and Approximations | Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+@session Technical Session 1 | 
+Resilience-based Mapping of Deep Neural Network Operations to Approximate Computing Units | Christoph Schorn {Christoph Schorn Dblpbjaxhcaj}; Matthias Roth {Matthias Roth Dblphcxijcd}; Andre Guntoro {Andre Guntoro Dblpjfxgdjd}; Gerd Ascheid {Gerd Ascheid Dblpacxfddg}
+Noise Budgeting in Multiple-Kernel Word-Length Optimization | Van-Phu Ha {Van-Phu Ha Dblpcgixbfic}; Tomofumi Yuki {Tomofumi Yuki Dblpbexiacf}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+Reliability Evaluation of Mixed-Precision Architectures | Paolo Rech {Paolo Rech Dblpgexfdea}; Fernando Fernandes dos Santos {Fernando Fernandes dos Santos Dblpafxfaccyb}; Daniel Oliveira {Daniel Oliveira Dblpbcbxbjdc}
+Approximate Computing of Transcendental Functions Applied to Artificial Neural Networks | Xin Fan {Xin Fan Dblpihxdacbyc}; Arthur Ruder; Cecilia Höffler; Tobias Gemmeke {Tobias Gemmeke Dblpfcxbacb}
+@session Technical Session 2 | 
+Targeting Approximation through Data Lifetime: A Quest for Optimization Metrics | Alessandro Savino {Alessandro Savino Dblphdxhgie}; Michele Portolan {Michele Portolan Dblpaaxfje}; Stefano Di Carlo {Stefano Di Carlo Dblphixbbgj}; Régis Leveugle {Régis Leveugle Dblpafxcgjg}
+Jump Search: A Fast Technique for the Synthesis of Approximate Circuits | Linus Witschen {Linus Witschen Dblpbhfxegde}; Hassan Ghasemzadeh Mohammadi {Hassan Ghasemzadeh Mohammadi Dblpgcxgacdyc}; Matthias Artmann {Matthias Artmann Dblpceaxjcha}; Marco Platzner {Marco Platzner Dblpgixdhci}
+An Approximate Communication Technique for Energy Efficient Networks on Chip | Giuseppe Ascia {Giuseppe Ascia Dblpcdxdfh}; Vincenzo Catania {Vincenzo Catania Dblpbcxfcj}; John Jose {John Jose Dblpbcdxhaec}; Salvatore Monteleone {Salvatore Monteleone Dblpbbjxjffg}; Maurizio Palesi {Maurizio Palesi Dblpefxbacf}; Davide Patti {Davide Patti Dblpjhxfij}
+Adjustable Precision Computing Using Redundant Arithmetic | Ali Skaf {Ali Skaf Dblpjaxeacc}; Mona Ezzadeen {Mona Ezzadeen Dblpcedxbbdc}; Mounir Benabdenbi {Mounir Benabdenbi Dblpdixgdjh}; Laurent Fesquet {Laurent Fesquet Dblpghxdced}
+Towards One Million Component Library of Approximate Circuits | Lukás Sekanina {Lukás Sekanina Dblpejxfijg}; Zdenek Vasícek {Zdenek Vasícek Dblpahxbgab}; Vojtech Mrazek {Vojtech Mrazek Dblpbfhxbdha}
+Exploiting Approximate Computing to Increase System Lifetime | Ernesto Sánchez {Ernesto Sánchez Dblpsxernestosanchez}; Paolo Bernardi {Paolo Bernardi Dblpgbxhiyc}; Wilson-Javier Pérez-Holguín {Wilson-Javier Pérez-Holguín Dblphixchf}
+Approximate Computing for Sizing Hidden Layer in CNN | Stefano Marrone {Stefano Marrone Dblpaixggagyc}; Carlo Sansone {Carlo Sansone Dblpjaxfdhh}

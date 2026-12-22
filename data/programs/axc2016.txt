@@ -1,0 +1,24 @@
+# AxC 2016 (2nd AxC), held with ESWEEK 2016
+# source: https://approximate.uni-paderborn.de/pages/general-info/program.php (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Opening and Keynote | Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+@keynote Approximate Computing: Ready for Prime Time? | Anand Raghunathan {Anand Raghunathan Dblphexdheh}
+@session Posters | 
+@poster Approximate Computing: Facing The Control Flow | M. Ammar Ben Khadra {M. Ammar Ben Khadra Dblpbecxhieh}; Dominik Stoffel {Dominik Stoffel Dblpjfxcdid}; Wolfgang Kunz {Wolfgang Kunz Dblpgjxehde}
+@poster Towards Approximate Computing Applications by Employing Mutation Code Approach | Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Domenico Amelino {Domenico Amelino Dblpbihxjjfa}; Antonino Mazzeo {Antonino Mazzeo Dblpegxca}; Alberto Bosio {Alberto Bosio Dblpgcxbead}
+@poster The Gamma multiset rewriting paradigm: a parallel approximate computing framework | Gabriel Paillard {Gabriel Paillard Dblpdfxbfea}; Rubens Almeida; Rui Mello Junior; Felipe M. G. França {Felipe M. G. França Dblpfxfelipemaiagalvaofranca}
+@poster Data Driven Optimizations for MTJ based Stochastic Computing | Ankit Mondal {Ankit Mondal Dblpcaaxcagd}; Ankur Srivastava {Ankur Srivastava Dblpidxbgjf}
+@poster Weather and Climate Simulations with Approximate Computing | Stephen Jeffress {Stephen Jeffress Dblpbhfxcejf}; Tim N. Palmer {Tim N. Palmer Dblpabxjehe}; Peter D. Düben {Peter D. Düben Dblpdjxbaiea}
+@session Session 1: Multi-Level Design and Test | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
+Data Dependent Loop Approximation Technique in High-Level Synthesis | Seogoo Lee {Seogoo Lee Dblpbdhxjcfg}; Lizy K. John {Lizy K. John Dblpjxlizykurianjohn}; Andreas Gerstlauer {Andreas Gerstlauer Dblpjgxcjfb}
+Multi-Level Approximation for Inexact Accelerator Synthesis Under Voltage Island Constraints | Georgios Zervakis {Georgios Zervakis Dblpbdfxaaai}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Vasileios Tsoutsouras {Vasileios Tsoutsouras Dblpbjxjiah}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}; Kiamal Z. Pekmestzi {Kiamal Z. Pekmestzi Dblpadxbfhh}
+Hardware/Software Co-Characterization for Approximate Computing | Alexander Schöll {Alexander Schöll Dblpbcdxhjha}; Claus Braun {Claus Braun Dblphfxiddh}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+A Case Study on the Approximate Test of Integrated Circuits | Imran Wali {Imran Wali Dblpbffxgbbc}; Arnaud Virazel {Arnaud Virazel Dblpegxgifd}; Patrick Girard {Patrick Girard Dblpeixgbbdyb}; Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Alberto Bosio {Alberto Bosio Dblpgcxbead}
+@session Session 2: Near Memory Computing and Deep Learning | Marco Platzner {Marco Platzner Dblpgixdhci}
+NAX: Near Data Approximate Computing | Amir Yazdanbakhsh {Amir Yazdanbakhsh Dblpeexihef}; Choungki Song {Choungki Song Dblpgixbbbia}; Pejman Lotfi-Kamran {Pejman Lotfi-Kamran Dblpejxeieh}; Hadi Esmaeilzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}; Nam Sung Kim {Nam Sung Kim Dblpbixbeac}; Jacob Sacks {Jacob Sacks Dblpcaixiidh}
+Approximate Computing in Deep Neural Networks | Hokchhay Tann {Hokchhay Tann Dblpbidxgcac}; Soheil Hashemi {Soheil Hashemi Dblpbhaxabbd}; R. Iris Bahar {R. Iris Bahar Dblpgixdici}; Sherief Reda {Sherief Reda Dblpbbxgfci}
+Using deep learning and imprecise computation for safety critical applications | Chi-Sheng Shih {Chi-Sheng Shih Dblpgdxbebe}; Chang-Min Yang {Chang-Min Yang Dblpbgixdihb}; Chun-Yo Lin; Pei-Kuei Tsung {Pei-Kuei Tsung Dblpddxbeee}; Roy Ju {Roy Ju Dblpjxroydzchingju}
+@session Session 3: Applications | 
+Trading sharpness with energy consumption in a lens autofocus application | Anca Molnos {Anca Molnos Dblpfjxdbei}; Yves Durand {Yves Durand Dblpchxfjja}; Nicolas Gonthier {Nicolas Gonthier Dblpccixgjhg}; Christian Fabre {Christian Fabre Dblpijxehea}
+Numeric Function Approximation with Separate Accuracy Domains | Jochen Rust {Jochen Rust Dblpbbgxbhga}; Steffen Paul {Steffen Paul Dblpfhxdej}
+Using Approximate Computing in Scientific Codes | Michael Lass {Michael Lass Dblpbjcxdegj}; Thomas D. Kühne {Thomas D. Kühne Dblpbgjxdbbd}; Christian Plessl {Christian Plessl Dblphgxfjdi}

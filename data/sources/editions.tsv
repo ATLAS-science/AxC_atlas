@@ -1,0 +1,11 @@
+# One row per edition of AxC. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2015	1		October 15-16, 2015	Paderborn, Germany	https://approximate.uni-paderborn.de/2015
+2	2016	2	esweek	October 6, 2016	Pittsburgh, PA, USA	https://approximate.uni-paderborn.de
+3	2018	3	ets	May 31 - June 1, 2018	Bremen, Germany	https://www.lirmm.fr/axc18
+4	2019	4	date	March 29, 2019	Florence, Italy	https://date19.date-conference.com/conference/workshop-w05
+5	2020	5			online	
+6	2021	6	iccad	November 4, 2021	online	
+7	2022	7	dac	July 10, 2022	San Francisco, CA, USA	https://www.iti.uni-stuttgart.de/en/chairs/ca/axc22
+8	2023	8	dsn	June 27, 2023	Porto, Portugal	https://www.iti.uni-stuttgart.de/en/chairs/ca/axc23
+9	2024	9	iccad	October 31, 2024	Newark, NJ, USA	https://www.axc2024.ecaslab.org/
